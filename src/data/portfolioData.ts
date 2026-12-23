@@ -356,10 +356,11 @@ export const VERIFIED_PROJECTS: PortfolioProject[] = [
     technologies: ['Python', 'Jupyter Notebook', 'NLP', 'Machine Learning'],
     repoName: 'BhashaBench-Krishi-Data-Science-project',
     repoUrl: 'https://github.com/srujanbharadwajs29-max/BhashaBench-Krishi-Data-Science-project',
+    liveDemoUrl: 'https://bhashabench-krishi-web.vercel.app',
     previewImageUrl:
       'https://raw.githubusercontent.com/srujanbharadwajs29-max/BhashaBench-Krishi-Data-Science-project/main/05_Visualizations/14_model_metrics_comparison.png',
     artwork: 'krishi',
-    sourceLabel: 'GitHub Repository',
+    sourceLabel: 'Live Demo + Repo',
   },
   {
     id: 'cloud-travel-expense-planner',
