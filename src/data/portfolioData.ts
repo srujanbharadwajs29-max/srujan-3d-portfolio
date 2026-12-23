@@ -302,10 +302,11 @@ export const VERIFIED_PROJECTS: PortfolioProject[] = [
     technologies: ['PyTorch', 'MobileNetV3', 'EfficientNet', 'OpenCV', 'React', 'FastAPI', 'Streamlit'],
     repoName: 'Skin-leison-Dermascopic-image-Detection',
     repoUrl: 'https://github.com/srujanbharadwajs29-max/Skin-leison-Dermascopic-image-Detection',
+    liveDemoUrl: 'https://skin-lesion-detection-five.vercel.app',
     previewImageUrl:
       'https://raw.githubusercontent.com/srujanbharadwajs29-max/Skin-leison-Dermascopic-image-Detection/main/public/Dermascopic.png',
     artwork: 'skin',
-    sourceLabel: 'GitHub Repository',
+    sourceLabel: 'Live Demo + Repo',
   },
   {
     id: 'ai-house-planner',
