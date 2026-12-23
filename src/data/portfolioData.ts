@@ -231,9 +231,10 @@ export const VERIFIED_PROJECTS: PortfolioProject[] = [
     technologies: ['Python', 'Machine Learning', 'Streamlit', 'XGBoost', 'LightGBM', 'CatBoost', 'Plotly'],
     repoName: 'Smart-Parking-Predictor',
     repoUrl: 'https://github.com/srujanbharadwajs29-max/Smart-Parking-Predictor',
+    liveDemoUrl: 'https://smart-parking-predictor-eight.vercel.app',
     demoVideoUrl: 'https://drive.google.com/file/d/1BUC1XkJ143zZGLMILWWaSTmrWXzBgaTI/view?usp=sharing',
     artwork: 'parking',
-    sourceLabel: 'GitHub Repository',
+    sourceLabel: 'Live Demo + Repo',
   },
   {
     id: 'atm-management-system',
